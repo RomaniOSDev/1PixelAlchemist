@@ -1,0 +1,6 @@
+framework module Pods_1PixelAlchemist {
+  umbrella header "Pods-1PixelAlchemist-umbrella.h"
+
+  export *
+  module * { export * }
+}
