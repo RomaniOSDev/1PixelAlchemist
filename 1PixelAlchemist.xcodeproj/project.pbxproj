@@ -6,6 +6,11 @@
 	objectVersion = 70;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		7408F6DB2F1BA78A0000D719 /* AppsFlyerLib in Frameworks */ = {isa = PBXBuildFile; productRef = 7408F6DA2F1BA78A0000D719 /* AppsFlyerLib */; };
+		7408F6DE2F1BA7B30000D719 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 7408F6DD2F1BA7B30000D719 /* FirebaseDatabase */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		32F0061CA826EB9E4A93BF00 /* Pods-1PixelAlchemist.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-1PixelAlchemist.release.xcconfig"; path = "Target Support Files/Pods-1PixelAlchemist/Pods-1PixelAlchemist.release.xcconfig"; sourceTree = "<group>"; };
 		43AA7EAE98219BF3A2D5B2ED /* Pods-1PixelAlchemist.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-1PixelAlchemist.debug.xcconfig"; path = "Target Support Files/Pods-1PixelAlchemist/Pods-1PixelAlchemist.debug.xcconfig"; sourceTree = "<group>"; };
@@ -32,6 +37,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7408F6DE2F1BA7B30000D719 /* FirebaseDatabase in Frameworks */,
+				7408F6DB2F1BA78A0000D719 /* AppsFlyerLib in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -121,6 +128,10 @@
 				Base,
 			);
 			mainGroup = 740BD4592F1AC139009EE249;
+			packageReferences = (
+				7408F6D92F1BA78A0000D719 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */,
+				7408F6DC2F1BA7B30000D719 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			productRefGroup = 740BD4632F1AC139009EE249 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -197,7 +208,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-PixelAlchemist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.pixelaas2.dreq1;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -234,7 +245,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-PixelAlchemist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.pixelaas2.dreq1;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -391,6 +402,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		7408F6D92F1BA78A0000D719 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.17.8;
+			};
+		};
+		7408F6DC2F1BA7B30000D719 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.8.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7408F6DA2F1BA78A0000D719 /* AppsFlyerLib */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7408F6D92F1BA78A0000D719 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */;
+			productName = AppsFlyerLib;
+		};
+		7408F6DD2F1BA7B30000D719 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7408F6DC2F1BA7B30000D719 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 740BD45A2F1AC139009EE249 /* Project object */;
 }

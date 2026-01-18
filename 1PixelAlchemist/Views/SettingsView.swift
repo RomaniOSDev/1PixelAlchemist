@@ -132,14 +132,14 @@ struct SettingsView: View {
     
     // Open privacy policy
     private func openPrivacyPolicy() {
-        if let url = URL(string: "https://example.com/privacy-policy") {
+        if let url = URL(string: "https://www.termsfeed.com/live/0a6c2583-fe1d-4bcc-b71f-2abc3634d1ca") {
             UIApplication.shared.open(url)
         }
     }
     
     // Open terms of service
     private func openTerms() {
-        if let url = URL(string: "https://example.com/terms-of-service") {
+        if let url = URL(string: "https://www.termsfeed.com/live/37cf4c1d-b955-4dbc-acbb-97231a35fd71") {
             UIApplication.shared.open(url)
         }
     }
