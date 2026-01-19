@@ -200,7 +200,7 @@ struct SettingsButtonRow: View {
                 
                 Spacer()
                 
-                Image(systemName: "chevron.right")
+                Image(systemName: "arrow.right")
                     .font(.caption)
                     .foregroundColor(.white.opacity(0.5))
             }

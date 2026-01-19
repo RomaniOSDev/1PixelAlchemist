@@ -119,7 +119,7 @@ struct ContentView: View {
                                 NavigationLink(destination: StatisticsView()) {
                                     MenuButton(
                                         title: "Statistics",
-                                        icon: "chart.bar.fill",
+                                        icon: "chart.bar",
                                         color: .paAqua,
                                         delay: 0.3,
                                         geometry: geometry
@@ -130,7 +130,7 @@ struct ContentView: View {
                                 NavigationLink(destination: SettingsView()) {
                                     MenuButton(
                                         title: "Settings",
-                                        icon: "gearshape.fill",
+                                        icon: "gearshape",
                                         color: .white.opacity(0.8),
                                         delay: 0.4,
                                         geometry: geometry
@@ -297,7 +297,7 @@ struct MenuButton: View {
             Spacer()
             
             // Arrow indicator
-            Image(systemName: "chevron.right")
+            Image(systemName: "arrow.right")
                 .font(.system(size: min(14, geometry.size.width * 0.035)))
                 .foregroundColor(color.opacity(0.6))
         }

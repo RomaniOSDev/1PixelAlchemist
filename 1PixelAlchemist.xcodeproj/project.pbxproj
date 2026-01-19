@@ -3,12 +3,47 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 70;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
 		7408F6DB2F1BA78A0000D719 /* AppsFlyerLib in Frameworks */ = {isa = PBXBuildFile; productRef = 7408F6DA2F1BA78A0000D719 /* AppsFlyerLib */; };
 		7408F6DE2F1BA7B30000D719 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 7408F6DD2F1BA7B30000D719 /* FirebaseDatabase */; };
+		74ECB6B32F1E176F006104A5 /* Marketing.md in Resources */ = {isa = PBXBuildFile; fileRef = 74ECB6872F1E176F006104A5 /* Marketing.md */; };
+		74ECB6B42F1E176F006104A5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 74ECB6A82F1E176F006104A5 /* Assets.xcassets */; };
+		74ECB6B52F1E176F006104A5 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 74ECB6AA2F1E176F006104A5 /* GoogleService-Info.plist */; };
+		74ECB6B72F1E176F006104A5 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 74ECB6AD2F1E176F006104A5 /* LaunchScreen.storyboard */; };
+		74ECB6B82F1E176F006104A5 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 74ECB6AF2F1E176F006104A5 /* Main.storyboard */; };
+		74ECB6B92F1E176F006104A5 /* Color+GameColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6892F1E176F006104A5 /* Color+GameColors.swift */; };
+		74ECB6BA2F1E176F006104A5 /* DailyChallenge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB68B2F1E176F006104A5 /* DailyChallenge.swift */; };
+		74ECB6BB2F1E176F006104A5 /* Element.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB68C2F1E176F006104A5 /* Element.swift */; };
+		74ECB6BC2F1E176F006104A5 /* EndlessMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB68D2F1E176F006104A5 /* EndlessMode.swift */; };
+		74ECB6BD2F1E176F006104A5 /* EnergySystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB68E2F1E176F006104A5 /* EnergySystem.swift */; };
+		74ECB6BE2F1E176F006104A5 /* GameBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB68F2F1E176F006104A5 /* GameBoard.swift */; };
+		74ECB6BF2F1E176F006104A5 /* GameStatistics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6902F1E176F006104A5 /* GameStatistics.swift */; };
+		74ECB6C02F1E176F006104A5 /* GridObstacles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6912F1E176F006104A5 /* GridObstacles.swift */; };
+		74ECB6C12F1E176F006104A5 /* HintSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6922F1E176F006104A5 /* HintSystem.swift */; };
+		74ECB6C22F1E176F006104A5 /* Level.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6932F1E176F006104A5 /* Level.swift */; };
+		74ECB6C32F1E176F006104A5 /* LevelObjectives.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6942F1E176F006104A5 /* LevelObjectives.swift */; };
+		74ECB6C42F1E176F006104A5 /* SpecialElements.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6952F1E176F006104A5 /* SpecialElements.swift */; };
+		74ECB6C52F1E176F006104A5 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6972F1E176F006104A5 /* Extensions.swift */; };
+		74ECB6C62F1E176F006104A5 /* FireBaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6982F1E176F006104A5 /* FireBaseManager.swift */; };
+		74ECB6C72F1E176F006104A5 /* InternetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6992F1E176F006104A5 /* InternetViewController.swift */; };
+		74ECB6C82F1E176F006104A5 /* LoaderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB69A2F1E176F006104A5 /* LoaderViewController.swift */; };
+		74ECB6C92F1E176F006104A5 /* PersistenceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB69B2F1E176F006104A5 /* PersistenceManager.swift */; };
+		74ECB6CA2F1E176F006104A5 /* WebViewContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB69C2F1E176F006104A5 /* WebViewContainer.swift */; };
+		74ECB6CB2F1E176F006104A5 /* AlchemyBookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB69E2F1E176F006104A5 /* AlchemyBookView.swift */; };
+		74ECB6CC2F1E176F006104A5 /* DailyChallengeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB69F2F1E176F006104A5 /* DailyChallengeView.swift */; };
+		74ECB6CD2F1E176F006104A5 /* ElementDescriptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6A02F1E176F006104A5 /* ElementDescriptionView.swift */; };
+		74ECB6CE2F1E176F006104A5 /* GameplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6A12F1E176F006104A5 /* GameplayView.swift */; };
+		74ECB6CF2F1E176F006104A5 /* LevelMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6A22F1E176F006104A5 /* LevelMapView.swift */; };
+		74ECB6D02F1E176F006104A5 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6A32F1E176F006104A5 /* OnboardingView.swift */; };
+		74ECB6D12F1E176F006104A5 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6A42F1E176F006104A5 /* SettingsView.swift */; };
+		74ECB6D22F1E176F006104A5 /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6A52F1E176F006104A5 /* StatisticsView.swift */; };
+		74ECB6D32F1E176F006104A5 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6A72F1E176F006104A5 /* AppDelegate.swift */; };
+		74ECB6D42F1E176F006104A5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6A92F1E176F006104A5 /* ContentView.swift */; };
+		74ECB6D52F1E176F006104A5 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6B02F1E176F006104A5 /* SceneDelegate.swift */; };
+		74ECB6D62F1E176F006104A5 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ECB6B12F1E176F006104A5 /* ViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -16,21 +51,43 @@
 		43AA7EAE98219BF3A2D5B2ED /* Pods-1PixelAlchemist.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-1PixelAlchemist.debug.xcconfig"; path = "Target Support Files/Pods-1PixelAlchemist/Pods-1PixelAlchemist.debug.xcconfig"; sourceTree = "<group>"; };
 		4F0168E00904F88DA31A0262 /* Pods_1PixelAlchemist.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_1PixelAlchemist.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		740BD4622F1AC139009EE249 /* 1PixelAlchemist.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 1PixelAlchemist.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		74ECB6872F1E176F006104A5 /* Marketing.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Marketing.md; sourceTree = "<group>"; };
+		74ECB6892F1E176F006104A5 /* Color+GameColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+GameColors.swift"; sourceTree = "<group>"; };
+		74ECB68B2F1E176F006104A5 /* DailyChallenge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyChallenge.swift; sourceTree = "<group>"; };
+		74ECB68C2F1E176F006104A5 /* Element.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Element.swift; sourceTree = "<group>"; };
+		74ECB68D2F1E176F006104A5 /* EndlessMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EndlessMode.swift; sourceTree = "<group>"; };
+		74ECB68E2F1E176F006104A5 /* EnergySystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnergySystem.swift; sourceTree = "<group>"; };
+		74ECB68F2F1E176F006104A5 /* GameBoard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameBoard.swift; sourceTree = "<group>"; };
+		74ECB6902F1E176F006104A5 /* GameStatistics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameStatistics.swift; sourceTree = "<group>"; };
+		74ECB6912F1E176F006104A5 /* GridObstacles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridObstacles.swift; sourceTree = "<group>"; };
+		74ECB6922F1E176F006104A5 /* HintSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HintSystem.swift; sourceTree = "<group>"; };
+		74ECB6932F1E176F006104A5 /* Level.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Level.swift; sourceTree = "<group>"; };
+		74ECB6942F1E176F006104A5 /* LevelObjectives.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelObjectives.swift; sourceTree = "<group>"; };
+		74ECB6952F1E176F006104A5 /* SpecialElements.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpecialElements.swift; sourceTree = "<group>"; };
+		74ECB6972F1E176F006104A5 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		74ECB6982F1E176F006104A5 /* FireBaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FireBaseManager.swift; sourceTree = "<group>"; };
+		74ECB6992F1E176F006104A5 /* InternetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InternetViewController.swift; sourceTree = "<group>"; };
+		74ECB69A2F1E176F006104A5 /* LoaderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoaderViewController.swift; sourceTree = "<group>"; };
+		74ECB69B2F1E176F006104A5 /* PersistenceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceManager.swift; sourceTree = "<group>"; };
+		74ECB69C2F1E176F006104A5 /* WebViewContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewContainer.swift; sourceTree = "<group>"; };
+		74ECB69E2F1E176F006104A5 /* AlchemyBookView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlchemyBookView.swift; sourceTree = "<group>"; };
+		74ECB69F2F1E176F006104A5 /* DailyChallengeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyChallengeView.swift; sourceTree = "<group>"; };
+		74ECB6A02F1E176F006104A5 /* ElementDescriptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElementDescriptionView.swift; sourceTree = "<group>"; };
+		74ECB6A12F1E176F006104A5 /* GameplayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameplayView.swift; sourceTree = "<group>"; };
+		74ECB6A22F1E176F006104A5 /* LevelMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelMapView.swift; sourceTree = "<group>"; };
+		74ECB6A32F1E176F006104A5 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		74ECB6A42F1E176F006104A5 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		74ECB6A52F1E176F006104A5 /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		74ECB6A72F1E176F006104A5 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		74ECB6A82F1E176F006104A5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		74ECB6A92F1E176F006104A5 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		74ECB6AA2F1E176F006104A5 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		74ECB6AB2F1E176F006104A5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		74ECB6AC2F1E176F006104A5 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		74ECB6AE2F1E176F006104A5 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		74ECB6B02F1E176F006104A5 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		74ECB6B12F1E176F006104A5 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		740BD49C2F1AC174009EE249 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 740BD4612F1AC139009EE249 /* 1PixelAlchemist */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		740BD4942F1AC174009EE249 /* 1PixelAlchemist */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (740BD49C2F1AC174009EE249 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = 1PixelAlchemist; sourceTree = "<group>"; };
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		740BD45F2F1AC139009EE249 /* Frameworks */ = {
@@ -57,7 +114,7 @@
 		740BD4592F1AC139009EE249 = {
 			isa = PBXGroup;
 			children = (
-				740BD4942F1AC174009EE249 /* 1PixelAlchemist */,
+				74ECB6B22F1E176F006104A5 /* 1PixelAlchemist */,
 				740BD4632F1AC139009EE249 /* Products */,
 				47EF67587B6F51E67F264D53 /* Pods */,
 				BF9746FC2C83E8DD843A78A7 /* Frameworks */,
@@ -70,6 +127,89 @@
 				740BD4622F1AC139009EE249 /* 1PixelAlchemist.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		74ECB6882F1E176F006104A5 /* AppStore */ = {
+			isa = PBXGroup;
+			children = (
+				74ECB6872F1E176F006104A5 /* Marketing.md */,
+			);
+			path = AppStore;
+			sourceTree = "<group>";
+		};
+		74ECB68A2F1E176F006104A5 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				74ECB6892F1E176F006104A5 /* Color+GameColors.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		74ECB6962F1E176F006104A5 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				74ECB68B2F1E176F006104A5 /* DailyChallenge.swift */,
+				74ECB68C2F1E176F006104A5 /* Element.swift */,
+				74ECB68D2F1E176F006104A5 /* EndlessMode.swift */,
+				74ECB68E2F1E176F006104A5 /* EnergySystem.swift */,
+				74ECB68F2F1E176F006104A5 /* GameBoard.swift */,
+				74ECB6902F1E176F006104A5 /* GameStatistics.swift */,
+				74ECB6912F1E176F006104A5 /* GridObstacles.swift */,
+				74ECB6922F1E176F006104A5 /* HintSystem.swift */,
+				74ECB6932F1E176F006104A5 /* Level.swift */,
+				74ECB6942F1E176F006104A5 /* LevelObjectives.swift */,
+				74ECB6952F1E176F006104A5 /* SpecialElements.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		74ECB69D2F1E176F006104A5 /* LoadingView */ = {
+			isa = PBXGroup;
+			children = (
+				74ECB6972F1E176F006104A5 /* Extensions.swift */,
+				74ECB6982F1E176F006104A5 /* FireBaseManager.swift */,
+				74ECB6992F1E176F006104A5 /* InternetViewController.swift */,
+				74ECB69A2F1E176F006104A5 /* LoaderViewController.swift */,
+				74ECB69B2F1E176F006104A5 /* PersistenceManager.swift */,
+				74ECB69C2F1E176F006104A5 /* WebViewContainer.swift */,
+			);
+			path = LoadingView;
+			sourceTree = "<group>";
+		};
+		74ECB6A62F1E176F006104A5 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				74ECB69D2F1E176F006104A5 /* LoadingView */,
+				74ECB69E2F1E176F006104A5 /* AlchemyBookView.swift */,
+				74ECB69F2F1E176F006104A5 /* DailyChallengeView.swift */,
+				74ECB6A02F1E176F006104A5 /* ElementDescriptionView.swift */,
+				74ECB6A12F1E176F006104A5 /* GameplayView.swift */,
+				74ECB6A22F1E176F006104A5 /* LevelMapView.swift */,
+				74ECB6A32F1E176F006104A5 /* OnboardingView.swift */,
+				74ECB6A42F1E176F006104A5 /* SettingsView.swift */,
+				74ECB6A52F1E176F006104A5 /* StatisticsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		74ECB6B22F1E176F006104A5 /* 1PixelAlchemist */ = {
+			isa = PBXGroup;
+			children = (
+				74ECB6882F1E176F006104A5 /* AppStore */,
+				74ECB68A2F1E176F006104A5 /* Extensions */,
+				74ECB6962F1E176F006104A5 /* Models */,
+				74ECB6A62F1E176F006104A5 /* Views */,
+				74ECB6A72F1E176F006104A5 /* AppDelegate.swift */,
+				74ECB6A82F1E176F006104A5 /* Assets.xcassets */,
+				74ECB6A92F1E176F006104A5 /* ContentView.swift */,
+				74ECB6AA2F1E176F006104A5 /* GoogleService-Info.plist */,
+				74ECB6AB2F1E176F006104A5 /* Info.plist */,
+				74ECB6AD2F1E176F006104A5 /* LaunchScreen.storyboard */,
+				74ECB6AF2F1E176F006104A5 /* Main.storyboard */,
+				74ECB6B02F1E176F006104A5 /* SceneDelegate.swift */,
+				74ECB6B12F1E176F006104A5 /* ViewController.swift */,
+			);
+			path = 1PixelAlchemist;
 			sourceTree = "<group>";
 		};
 		BF9746FC2C83E8DD843A78A7 /* Frameworks */ = {
@@ -95,9 +235,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				740BD4942F1AC174009EE249 /* 1PixelAlchemist */,
 			);
 			name = 1PixelAlchemist;
 			productName = 1PixelAlchemist;
@@ -146,6 +283,11 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				74ECB6B32F1E176F006104A5 /* Marketing.md in Resources */,
+				74ECB6B42F1E176F006104A5 /* Assets.xcassets in Resources */,
+				74ECB6B52F1E176F006104A5 /* GoogleService-Info.plist in Resources */,
+				74ECB6B72F1E176F006104A5 /* LaunchScreen.storyboard in Resources */,
+				74ECB6B82F1E176F006104A5 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -181,10 +323,59 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				74ECB6B92F1E176F006104A5 /* Color+GameColors.swift in Sources */,
+				74ECB6BA2F1E176F006104A5 /* DailyChallenge.swift in Sources */,
+				74ECB6BB2F1E176F006104A5 /* Element.swift in Sources */,
+				74ECB6BC2F1E176F006104A5 /* EndlessMode.swift in Sources */,
+				74ECB6BD2F1E176F006104A5 /* EnergySystem.swift in Sources */,
+				74ECB6BE2F1E176F006104A5 /* GameBoard.swift in Sources */,
+				74ECB6BF2F1E176F006104A5 /* GameStatistics.swift in Sources */,
+				74ECB6C02F1E176F006104A5 /* GridObstacles.swift in Sources */,
+				74ECB6C12F1E176F006104A5 /* HintSystem.swift in Sources */,
+				74ECB6C22F1E176F006104A5 /* Level.swift in Sources */,
+				74ECB6C32F1E176F006104A5 /* LevelObjectives.swift in Sources */,
+				74ECB6C42F1E176F006104A5 /* SpecialElements.swift in Sources */,
+				74ECB6C52F1E176F006104A5 /* Extensions.swift in Sources */,
+				74ECB6C62F1E176F006104A5 /* FireBaseManager.swift in Sources */,
+				74ECB6C72F1E176F006104A5 /* InternetViewController.swift in Sources */,
+				74ECB6C82F1E176F006104A5 /* LoaderViewController.swift in Sources */,
+				74ECB6C92F1E176F006104A5 /* PersistenceManager.swift in Sources */,
+				74ECB6CA2F1E176F006104A5 /* WebViewContainer.swift in Sources */,
+				74ECB6CB2F1E176F006104A5 /* AlchemyBookView.swift in Sources */,
+				74ECB6CC2F1E176F006104A5 /* DailyChallengeView.swift in Sources */,
+				74ECB6CD2F1E176F006104A5 /* ElementDescriptionView.swift in Sources */,
+				74ECB6CE2F1E176F006104A5 /* GameplayView.swift in Sources */,
+				74ECB6CF2F1E176F006104A5 /* LevelMapView.swift in Sources */,
+				74ECB6D02F1E176F006104A5 /* OnboardingView.swift in Sources */,
+				74ECB6D12F1E176F006104A5 /* SettingsView.swift in Sources */,
+				74ECB6D22F1E176F006104A5 /* StatisticsView.swift in Sources */,
+				74ECB6D32F1E176F006104A5 /* AppDelegate.swift in Sources */,
+				74ECB6D42F1E176F006104A5 /* ContentView.swift in Sources */,
+				74ECB6D52F1E176F006104A5 /* SceneDelegate.swift in Sources */,
+				74ECB6D62F1E176F006104A5 /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		74ECB6AD2F1E176F006104A5 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				74ECB6AC2F1E176F006104A5 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		74ECB6AF2F1E176F006104A5 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				74ECB6AE2F1E176F006104A5 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		740BD4762F1AC13A009EE249 /* Debug */ = {
@@ -197,6 +388,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 1PixelAlchemist/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Pixel Alchemist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -234,6 +426,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 1PixelAlchemist/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Pixel Alchemist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
